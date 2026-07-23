@@ -1,3 +1,0 @@
-Skipping image OS validation for hb__acaca14ec18484a64569cd98d7a5de97: docker inspect returned 1
-Collecting main service artifacts
-Trial log-report__ZBpStdd failed: No reward file found at jobs/2026-07-24__00-14-05/log-report__ZBpStdd/verifier/reward.txt or jobs/2026-07-24__00-14-05/log-report__ZBpStdd/verifier/reward.json
